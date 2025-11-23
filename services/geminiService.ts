@@ -2,7 +2,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { SimulationNode } from "../types";
 
 // Ensure API key is available, but prevent crash if missing during init
-const apiKey = process.env.API_KEY || 'dummy_key_to_prevent_init_crash';
+const apiKey = import.meta.env.VITE_API_KEY || 'dummy_key_to_prevent_init_crash';
 
 const ai = new GoogleGenAI({ apiKey });
 
